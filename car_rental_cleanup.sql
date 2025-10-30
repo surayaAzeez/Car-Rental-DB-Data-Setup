@@ -1,0 +1,11 @@
+drop table if exists service;
+drop table if exists review;
+drop table if exists queue;
+drop table if exists fine;
+drop table if exists rental_agreement;
+drop table if exists car;
+drop table if exists invoice_item;
+drop table if exists payment;
+drop table if exists invoice;
+drop table if exists member;
+drop table if exists membership_level;
